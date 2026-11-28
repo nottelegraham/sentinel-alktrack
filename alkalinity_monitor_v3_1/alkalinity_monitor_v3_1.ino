@@ -219,7 +219,7 @@ const float SLOPE_MAX_PCT      = 105.0f;
 // ── Validity limits ──────────────────────────────────────────
 const float MIN_VALID_PH     =  6.50f;
 const float MAX_VALID_PH     =  9.20f;
-const float MIN_VALID_TEMP_C = 15.0f;
+const float MIN_VALID_TEMP_C = 10.0f;
 const float MAX_VALID_TEMP_C = 35.0f;
 const float MIN_VALID_DKH    =  3.0f;
 const float MAX_VALID_DKH    = 20.0f;
